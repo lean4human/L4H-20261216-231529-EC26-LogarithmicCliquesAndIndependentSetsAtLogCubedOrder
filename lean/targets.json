@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-231529-EC26-LogarithmicCliquesAndIndependentSetsAtLogCubedOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "def92491b90df4c0d4d976979863c7f5b475e20627d5f4fee0f9d34a05e31a44",
+      "source": {
+        "revision": "e007c5d0fde6dfec07512a1e20c2c5563d01d21e",
+        "path": "README.md",
+        "sha256": "b9b91fe4bc7c58d96a3bfd3928592c7dabea7f4ae3cadf6e9efd196962f74990",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Erdős Problems, Problem 805, second question, about induced subgraphs whose order is the cube of the logarithm. The problem is attributed to Erdős and Hajnal in Erdős’s 1991 chapter, pages 397–406.",
+        "prior_credit": "Erdős and Hajnal posed the question and expected a negative answer for the cubic logarithm. Alon and Sudakov showed nonexistence at a smaller induced-subgraph order. Alon, Bucić, and Sudakov gave a construction at a larger order."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every sufficiently large integer $n$, does there exist a simple undirected graph on $n$ vertices such that every induced subgraph on exactly $\\lfloor(\\log n)^3\\rfloor$ vertices contains both a clique of size at least $\\log n$ and an independent set of size at least $\\log n$?",
+          "title": "Logarithmic cliques and independent sets in every induced subgraph of log-cubed order",
+          "value": "The question fixes a single local Ramsey threshold. A graph must contain both kinds of vertex sets in each subset of the prescribed order, with the size of each set measured against the logarithm of the full graph order."
+        },
+        "zh": {
+          "statement": "是否对每个充分大的整数 $n$，都存在一个有 $n$ 个顶点的无向简单图，使得它的每个恰有 $\\lfloor(\\log n)^3\\rfloor$ 个顶点的诱导子图，都同时含有一个大小至少为 $\\log n$ 的团和一个大小至少为 $\\log n$ 的独立集？",
+          "title": "顶点数为对数三次方的每个诱导子图都含对数大的团和独立集吗？",
+          "value": "这一问固定了一个局部拉姆齐阈值。图的每个指定大小的顶点子集都必须含有团和独立集，两者的大小下限都由全图顶点数的对数给出。"
+        }
+      }
+    }
+  }
 }
